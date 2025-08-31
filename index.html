@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HeadLiner</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>📰 HeadLiner</h1>
+    <p class="tagline">Stay ahead with the latest updates</p>
+
+    <div class="search-bar">
+      <input type="text" id="search-box" placeholder="🔍 Search the world...">
+      <button id="search-btn">Search</button>
+    </div>
+    <nav class="category-bar">
+      <button class="category" data-category="general">Top Stories</button>
+      <button class="category" data-category="entertainment">Entertainment</button>
+      <button class="category" data-category="weather">Weather</button>
+      <button class="category" data-category="sports">Sports</button>
+      <button class="category" data-category="politics">Politics</button>
+      <button class="category" data-category="bollywood">Bollywood</button>
+    </nav>
+  </header>
+
+  <main id="news-container"></main>
+
+  <script src="script.js"></script>
+</body>
+</html>
